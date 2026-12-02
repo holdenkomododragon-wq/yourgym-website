@@ -1,0 +1,7 @@
+YOURGYM ON IPHONE OR IPAD
+
+The website button “Download for iPhone or iPad” opens app/install.html.
+On an iPhone or iPad, open that page in Safari, tap Share, choose Add to Home Screen, and tap Add.
+
+This is the YourGym mobile web app (PWA) install flow. It is not a signed IPA and is not distributed through the App Store.
+The current mobile page identifies the mobile build as a test build; scanner model files may need to download on first use.

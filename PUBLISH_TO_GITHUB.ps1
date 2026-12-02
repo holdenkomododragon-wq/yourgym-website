@@ -2,92 +2,66 @@ $ErrorActionPreference = 'Stop'
 
 function Require-Command([string]$Name) {
     if (-not (Get-Command $Name -ErrorAction SilentlyContinue)) {
-        throw "Required command '$Name' was not found. Install it first (see README_GITHUB_PAGES.txt), reopen PowerShell, and retry."
+        throw "Required command '$Name' was not found. Install Git and GitHub CLI, reopen PowerShell, and retry."
     }
 }
 
 Require-Command 'git'
 Require-Command 'gh'
 
-$repoName = 'yourgym-website'
-$root = Split-Path -Parent $MyInvocation.MyCommand.Path
-Set-Location $root
+$source = (Resolve-Path (Split-Path -Parent $MyInvocation.MyCommand.Path)).Path
+$repoUrl = 'https://github.com/holdenkomododragon-wq/yourgym-website.git'
+$work = Join-Path $env:TEMP ('yourgym-publish-' + [guid]::NewGuid().ToString('N'))
 
-$auth = gh auth status 2>&1
-if ($LASTEXITCODE -ne 0) {
-    Write-Host 'GitHub CLI is not signed in. Starting the GitHub sign-in flow...' -ForegroundColor Yellow
-    gh auth login
-    if ($LASTEXITCODE -ne 0) { throw 'GitHub sign-in did not complete.' }
-}
-
-$account = gh api user --jq .login
-if ($LASTEXITCODE -ne 0 -or [string]::IsNullOrWhiteSpace($account)) {
-    throw 'Could not read the signed-in GitHub username. Run gh auth login and try again.'
-}
-$userId = gh api user --jq .id
-if ($LASTEXITCODE -ne 0 -or [string]::IsNullOrWhiteSpace($userId)) {
-    throw 'Could not read the GitHub account ID for a private noreply commit address.'
-}
-$fullRepo = "$account/$repoName"
-Write-Host "Publishing website to https://github.com/$fullRepo" -ForegroundColor Cyan
-
-if (-not (Test-Path (Join-Path $root '.git'))) {
-    git init -b main
-    if ($LASTEXITCODE -ne 0) { throw 'Could not initialize the local Git repository.' }
-} else {
-    git branch -M main
-    if ($LASTEXITCODE -ne 0) { throw 'Could not set the local branch to main.' }
-}
-
-# Configure a privacy-preserving noreply commit identity if this new folder has none.
-$gitName = git config user.name 2>$null
-if ([string]::IsNullOrWhiteSpace(($gitName -join '').Trim())) {
-    git config user.name $account
-}
-$gitEmail = git config user.email 2>$null
-if ([string]::IsNullOrWhiteSpace(($gitEmail -join '').Trim())) {
-    git config user.email "$userId+$account@users.noreply.github.com"
-}
-
-git add --all
-if ($LASTEXITCODE -ne 0) { throw 'Git could not stage the website files.' }
-git diff --cached --quiet
-$hasChanges = ($LASTEXITCODE -eq 1)
-if ($LASTEXITCODE -gt 1) { throw 'Git could not inspect staged changes.' }
-if ($hasChanges) {
-    git commit -m 'Publish YourGym.us website'
-    if ($LASTEXITCODE -ne 0) { throw 'Git commit failed.' }
-}
-
-$repoExists = $true
-gh repo view $fullRepo --json name | Out-Null
-if ($LASTEXITCODE -ne 0) { $repoExists = $false }
-
-if (-not $repoExists) {
-    Write-Host 'Creating a new PUBLIC GitHub repository (required for free Pages hosting)...' -ForegroundColor Yellow
-    gh repo create $repoName --public --source $root --remote origin --push
-    if ($LASTEXITCODE -ne 0) { throw 'Could not create/push the GitHub repository.' }
-} else {
-    $visibility = gh repo view $fullRepo --json visibility --jq .visibility
-    if ($LASTEXITCODE -ne 0) { throw 'Could not read repository visibility.' }
-    if ($visibility -ne 'PUBLIC') {
-        throw "The existing repository $fullRepo is $visibility. This publishing script will not change it to public automatically. Make it public in GitHub settings, or choose a different repository name."
-    }
-    $remote = git remote get-url origin 2>$null
+try {
+    gh auth status 2>&1 | Out-Host
     if ($LASTEXITCODE -ne 0) {
-        git remote add origin "https://github.com/$fullRepo.git"
-    } else {
-        git remote set-url origin "https://github.com/$fullRepo.git"
+        Write-Host 'Sign in to GitHub first...' -ForegroundColor Yellow
+        gh auth login
+        if ($LASTEXITCODE -ne 0) { throw 'GitHub sign-in did not complete.' }
     }
-    if ($LASTEXITCODE -ne 0) { throw 'Could not configure the GitHub remote.' }
-    git push -u origin main
-    if ($LASTEXITCODE -ne 0) { throw 'Could not push the website to GitHub.' }
-}
+    gh auth setup-git
+    if ($LASTEXITCODE -ne 0) { throw 'Could not configure Git to use your GitHub sign-in.' }
 
-Write-Host ''
-Write-Host 'Website files have been pushed successfully.' -ForegroundColor Green
-Write-Host 'Next: configure GitHub Pages and the custom domain in the browser.' -ForegroundColor Cyan
-Start-Process "https://github.com/$fullRepo/settings/pages"
-Write-Host "Repository: https://github.com/$fullRepo"
-Write-Host "Pages settings: https://github.com/$fullRepo/settings/pages"
-Write-Host 'In Settings > Pages, select Deploy from a branch, main, /(root), then set custom domain to yourgym.us.'
+    Write-Host 'Downloading the current main branch from your real repository...' -ForegroundColor Cyan
+    git clone --branch main $repoUrl $work
+    if ($LASTEXITCODE -ne 0) { throw 'Could not clone the existing repository. Check your GitHub access and internet connection.' }
+
+    Write-Host 'Copying the updated website files into the cloned repository...' -ForegroundColor Cyan
+    robocopy $source $work /E /XD .git /XF '*.zip' | Out-Host
+    $copyCode = $LASTEXITCODE
+    if ($copyCode -ge 8) { throw "File copy failed (robocopy exit code $copyCode)." }
+
+    Set-Location $work
+    git add -A
+    if ($LASTEXITCODE -ne 0) { throw 'Git could not stage the updated files.' }
+    git diff --cached --quiet
+    $diffCode = $LASTEXITCODE
+    if ($diffCode -eq 0) {
+        Write-Host 'GitHub already has these exact files; no new commit was needed.' -ForegroundColor Yellow
+    } elseif ($diffCode -eq 1) {
+        git commit -m 'Add iPhone and iPad install button to homepage'
+        if ($LASTEXITCODE -ne 0) { throw 'Git commit failed.' }
+        git push origin main
+        if ($LASTEXITCODE -ne 0) { throw 'Push failed. Your live GitHub repository has NOT been updated.' }
+    } else {
+        throw 'Git could not inspect staged changes.'
+    }
+
+    Write-Host 'Verifying the actual file on GitHub...' -ForegroundColor Cyan
+    $rawUrl = 'https://raw.githubusercontent.com/holdenkomododragon-wq/yourgym-website/main/index.html'
+    $liveHtml = (Invoke-WebRequest -Uri $rawUrl -UseBasicParsing).Content
+    if ($liveHtml -notmatch 'Download for iPhone or iPad' -or $liveHtml -notmatch './app/install.html') {
+        throw 'The pushed homepage could not be verified on GitHub. Do not assume the website is updated.'
+    }
+
+    Write-Host ''
+    Write-Host 'SUCCESS: GitHub main/index.html now contains the iPhone/iPad button and install-page link.' -ForegroundColor Green
+    Write-Host 'GitHub file: https://github.com/holdenkomododragon-wq/yourgym-website/blob/main/index.html'
+    Write-Host 'Website: https://yourgym.us'
+    Write-Host 'If the website still shows the old page, wait a few minutes for GitHub Pages, then hard-refresh with Ctrl+F5.'
+    Start-Process 'https://github.com/holdenkomododragon-wq/yourgym-website/blob/main/index.html'
+} finally {
+    Set-Location $source
+    if (Test-Path $work) { Remove-Item $work -Recurse -Force -ErrorAction SilentlyContinue }
+}
