@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="theme-color" content="#f4f5f1">
+  <meta name="description" content="Install the YourGym mobile web app on iPhone or iPad.">
+  <title>Install YourGym on iPhone or iPad</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/icons/yourgym-192.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icons/yourgym-192.png">
+  <link rel="stylesheet" href="css/style.css?v=1.8.25.30-mobile-pwa">
+  <script src="js/data.js" defer></script>
+  <script src="js/app.js?v=1.8.25.30-mobile-pwa" defer></script>
+</head>
+<body>
+  <header class="site-header container">
+    <a class="brand" href="index.html"><span class="brand-mark">Y</span><span>YourGym</span></a>
+    <div class="header-actions"><a class="button button-outline" href="login.html?mobile=1">Log in</a></div>
+  </header>
+  <main class="container" style="max-width:820px;padding:54px 0 100px">
+    <span class="eyebrow">YOURGYM MOBILE TEST</span>
+    <h1 style="font:700 clamp(38px,6vw,58px)/1.05 Manrope,sans-serif;letter-spacing:-2px;margin:16px 0">YourGym on your iPhone or iPad.</h1>
+    <p style="color:#777b73;max-width:650px;line-height:1.8">Install YourGym from Safari. It opens from your Home Screen in its own app-style window, without needing an App Store download.</p>
+    <div class="panel" style="margin-top:26px;display:grid;gap:14px;max-width:620px">
+      <a class="button button-dark button-large" href="login.html?mobile=1">Open YourGym</a>
+      <button class="button button-outline button-large" type="button" data-pwa-install hidden>Install YourGym</button>
+      <div>
+        <h2 class="panel-title">Add it to your Home Screen</h2>
+        <p class="panel-subtitle" data-install-instructions role="status" aria-live="polite">On iPhone or iPad, open this page in Safari, tap Share, choose Add to Home Screen, turn on Open as Web App if it appears, and tap Add.</p>
+      </div>
+      <p class="form-message" data-install-message role="status" aria-live="polite" hidden></p>
+    </div>
+    <div class="panel" style="margin-top:18px;max-width:620px">
+      <h2 class="panel-title">Camera and equipment scanning</h2>
+      <p class="panel-subtitle">YourGym can use the camera or photo upload in Safari after you approve camera access. The mobile scanner uses the browser's on-device SigLIP 2 image matcher. Its first scan downloads the model files and caches them in this browser. Keep an internet connection for the first scan.</p>
+      <p class="panel-subtitle" style="margin-top:10px">The Windows-only Ollama models (EmbeddingGemma 2 and Qwen3.5 9B) are not used on iPhone or iPad. The mobile version is a test build, so scan speed and model memory use may vary by device.</p>
+    </div>
+  </main>
+</body>
+</html>

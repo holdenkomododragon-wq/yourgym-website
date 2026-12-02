@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <script src="js/scanner-config.js?v=1.8.25.17" defer></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="theme-color" content="#f4f5f1">
+  <title>Profile · YourGym</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/icons/yourgym-192.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icons/yourgym-192.png">
+  <link rel="stylesheet" href="css/style.css?v=20261026-phone-menu-qr-v1">
+  <script src="js/data.js" defer></script>
+  <script src="js/app.js?v=20261026-machine-update-v3" defer></script>
+  <script src="js/profile.js" defer></script>
+
+<script src="js/draft-store.js?v=1.8.25.17" defer></script><script src="js/soft-nav.js?v=1.8.25.17" defer></script>
+</head>
+<body data-page="profile">
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="home.html"><span class="brand-mark">Y</span><span>YourGym</span></a>
+      <div class="sidebar-label">YOUR WORKSPACE</div>
+      <nav class="side-nav" data-side-nav aria-label="Workspace navigation"><a href="home.html" aria-label="Home"><span aria-hidden="true">⌂</span>Home</a><a href="scan.html" aria-label="Scan"><span aria-hidden="true">⌖</span>Scan</a><a href="workouts.html" aria-label="Workout Generator"><span aria-hidden="true">↗</span>Workout Generator</a><a href="saved-workouts.html" aria-label="Saved Workouts"><span aria-hidden="true">▣</span>Saved Workouts</a><a href="equipment.html" aria-label="Machine Library"><span aria-hidden="true">▤</span>Machine Library</a><a href="profile.html" class="active" aria-current="page" aria-label="Profile"><span aria-hidden="true">◉</span>Profile</a></nav>
+      <div class="sidebar-bottom">
+        <a href="settings.html" class="simple-link">⚙ Settings</a>
+        <div class="sidebar-user"><a class="user-avatar" href="profile.html" aria-label="Your profile" data-user-initial>A</a><span><strong data-sidebar-name>Member</strong><small>YourGym member</small></span></div>
+      </div>
+    </aside>
+    <div class="app-content">
+      <header class="app-topbar">
+        <div class="breadcrumb"><a href="home.html">Home</a> &nbsp;/&nbsp; <strong>Profile</strong></div>
+        <div class="app-top-actions"><a class="icon-button" href="settings.html" aria-label="Settings">⚙</a><a class="user-avatar" href="profile.html" aria-label="Your profile" data-user-initial>A</a></div>
+      </header>
+      <main class="app-main">
+        <div class="page-heading">
+          <div><span class="eyebrow">YOUR TRAINING, YOUR STORY</span><h1>Your profile.</h1><p>Update your YourGym profile details.</p></div>
+        </div>
+        <section class="panel profile-identity" aria-label="Current local profile">
+          <span class="user-avatar profile-avatar" data-user-initial>A</span>
+          <div><h2 class="panel-title" data-user-name>Member</h2><p class="panel-subtitle">Saved in your local YourGym profile</p></div>
+        </section>
+        <section class="panel profile-edit-panel" aria-labelledby="profile-edit-heading">
+          <h2 class="panel-title" id="profile-edit-heading">Profile details</h2>
+          <p class="panel-subtitle">Manage your YourGym profile.</p>
+          <form class="profile-edit-form" data-profile-form>
+            <div class="field"><label for="profile-name">Display name</label><input id="profile-name" name="name" type="text" minlength="2" maxlength="40" autocomplete="nickname" required></div>
+            <button class="button button-dark" type="submit">Save profile</button>
+          </form>
+          <p class="form-message" data-profile-message role="status" aria-live="polite"></p>
+        </section>
+      </main>
+    </div>
+    <nav class="mobile-nav" data-mobile-nav aria-label="Primary navigation"><a href="home.html" aria-label="Home"><span aria-hidden="true">⌂</span>Home</a><a href="scan.html" aria-label="Scan"><span aria-hidden="true">⌖</span>Scan</a><a href="workouts.html" aria-label="Workout Generator"><span aria-hidden="true">↗</span>Generator</a><a href="saved-workouts.html" aria-label="Saved Workouts"><span aria-hidden="true">▣</span>Saved</a><a href="equipment.html" aria-label="Machine Library"><span aria-hidden="true">▤</span>Machines</a><a href="profile.html" class="active" aria-current="page" aria-label="Profile"><span aria-hidden="true">◉</span>Profile</a></nav>
+  </div>
+
+<style>.yourgym-legal-links{padding:18px 20px;text-align:center;font:12px/1.5 "Segoe UI",Arial,sans-serif;color:#657064}.yourgym-legal-links a{color:#365a2c;font-weight:700;margin:0 8px}</style><nav class="yourgym-legal-links" aria-label="Legal information"><a href="terms.html">Terms of Use</a><a href="privacy.html">Privacy Notice</a></nav>
+</body>
+</html>

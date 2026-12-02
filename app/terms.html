@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>YourGym Terms of Use</title>
+  <style>
+    :root{--ink:#20231f;--muted:#596257;--line:#e1e5dc;--green:#c7f45c;--deep:#2e442d;--bg:#f5f6f2}
+    *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "Segoe UI",Arial,sans-serif}
+    .top{background:#fff;border-bottom:1px solid var(--line);padding:18px max(20px,calc((100% - 850px)/2));display:flex;justify-content:space-between;gap:18px;align-items:center;flex-wrap:wrap}
+    .brand{font-weight:850;font-size:20px;letter-spacing:-.5px}.brand-mark{display:inline-grid;place-items:center;background:var(--green);border-radius:9px;width:32px;height:32px;margin-right:8px}
+    .links{display:flex;gap:16px;flex-wrap:wrap}.links a,a{color:#365a2c;font-weight:700}
+    main{max-width:850px;margin:34px auto;padding:34px clamp(20px,5vw,54px);background:#fff;border:1px solid var(--line);border-radius:22px;box-shadow:0 18px 55px #20231f0d}
+    h1{font-size:clamp(29px,4vw,40px);line-height:1.15;letter-spacing:-1px;margin:0 0 8px}h2{font-size:20px;margin:30px 0 8px;line-height:1.3}p,li{color:#353d33}p{margin:9px 0}ul{padding-left:23px}li{margin:6px 0}
+    .meta{color:var(--muted);font-size:13px}.notice{border:1px solid #e0e7d4;background:#f7f9f3;border-radius:14px;padding:16px;margin:21px 0}.notice strong{color:var(--deep)}
+    footer{max-width:850px;margin:0 auto 36px;padding:0 20px;color:var(--muted);font-size:12px}
+    @media(max-width:600px){.top{padding:16px 20px}main{margin:14px 10px;border-radius:16px;padding:24px 20px}}
+  </style>
+</head>
+<body>
+  <header class="top"><div class="brand"><span class="brand-mark">Y</span>YourGym</div><nav class="links" aria-label="Legal pages"><a href="privacy.html">Privacy Notice</a><a href="setup.html">Back to setup</a></nav></header>
+  <main>
+    <h1>Terms of Use</h1>
+    <p class="meta">Version 1.1.0 · Effective October 25, 2026</p>
+    <div class="notice"><strong>Important:</strong> YourGym is a beta fitness tool, not medical care. These terms are a practical starting point, not legal advice or a promise that the product complies with every law in every location. Before public release, the operator should have these terms and the Privacy Notice reviewed for the countries and states where the app will be offered.</div>
+
+    <h2>1. About YourGym and accepting these terms</h2>
+    <p>YourGym is a workout-planning and equipment-inventory application. By checking the agreement box and using the desktop app, you confirm that you have read these terms and the <a href="privacy.html">Privacy Notice</a>. If you do not agree, do not continue with the app. You may stop using it at any time.</p>
+
+    <h2>2. Eligibility and young users</h2>
+    <p>You must be legally allowed to use the app under the laws that apply to you. For this release, do not create a profile or submit personal information about a child under 13. If you are under the age of majority where you live, use the app only with any parent or guardian permission required by law. The current release does not implement verified parental consent or a dedicated child-account workflow. Before marketing to children or knowingly collecting their personal information, the operator must evaluate and implement applicable child-privacy requirements.</p>
+
+    <h2>3. Fitness and safety notice</h2>
+    <p>YourGym provides general exercise information and automatically generated suggestions. It is not a healthcare provider, does not diagnose, treat, or prevent any condition, and does not replace medical advice, rehabilitation guidance, or instruction from a qualified fitness professional.</p>
+    <ul>
+      <li>Exercise suggestions, equipment labels, instructions, and model-generated answers may be inaccurate, incomplete, or unsuitable for you.</li>
+      <li>Choose movements and loads that match your abilities, use equipment as instructed by its manufacturer, and follow the safety rules of the facility where you train.</li>
+      <li>Stop if an activity causes pain, dizziness, or unusual symptoms. Seek appropriate professional help when you have a medical concern or are unsure an exercise is safe for you.</li>
+      <li>Do not rely on YourGym for emergency decisions or as a substitute for a supervised training plan where supervision is needed.</li>
+    </ul>
+
+    <h2>4. Beta status and availability</h2>
+    <p>The app is provided as a work in progress. Features may change, become temporarily unavailable, or contain bugs. The desktop version uses Supabase Auth for online account sign-in, email confirmation, and password recovery. Profile, equipment, workout, and training records remain local and are not automatically synchronized between devices. You are responsible for keeping a backup of information you cannot afford to lose.</p>
+
+    <h2>5. Local data, photos, and network connections</h2>
+    <p>In this desktop release, profile information, workout records, equipment entries, preferences, and cached AI assets are stored locally on your device. Email address and account credentials are processed by Supabase Auth for sign-in and password recovery. Selected equipment photos are processed by the on-device scanning code; this release does not include a YourGym-operated photo-upload endpoint. The app can contact third-party hosting services to download the Electron runtime, optional AI Workout Generator runtime/model files when you request AI generation, optional licensed scanner reference photos after your approval, and some externally hosted exercise imagery. The scanner uses conventional local image comparisons and does not use AI recognition. Those services may receive ordinary connection information such as your IP address and requested file URL when your device connects to them.</p>
+    <p>Keep your Windows account secure and avoid entering sensitive medical, financial, or identity information. People who have access to your Windows account or device may be able to access local app data. Uninstalling or deleting the launcher may not remove the separate local profile. See the <a href="privacy.html">Privacy Notice</a> for current storage and removal details.</p>
+
+    <h2>6. AI and third-party components</h2>
+    <p>AI features depend on third-party libraries, models, and hosting services. Model outputs are generated automatically and are not reviewed by a qualified trainer or clinician. Third-party software and model licenses continue to apply to those components; these terms do not replace or override their licenses.</p>
+
+    <h2>7. Your content and permitted use</h2>
+    <p>You remain responsible for the photos, labels, workout details, and other information you enter. Do not use the app to break the law, infringe another person's rights, upload content you do not have permission to use, interfere with the app or another person's device, or attempt to misuse a service connected to it. Because data is stored locally in this release, YourGym does not need ownership of your personal workout entries or photos to operate those local features.</p>
+
+    <h2>8. Intellectual property</h2>
+    <p>The YourGym name, interface, and original app materials are owned by their respective rights holders, subject to third-party components, image credits, and licenses identified in the app or source files. You may use the app for its intended personal fitness-planning purpose. No rights to third-party material are granted beyond the applicable license.</p>
+
+    <h2>9. Feedback</h2>
+    <p>If you choose to send feedback, do not include private information that is not needed to explain the issue. You allow the operator to use general suggestions to improve YourGym without requiring payment to you, but this does not transfer ownership of your personal data or other content you submit.</p>
+
+    <h2>10. Disclaimers and limits allowed by law</h2>
+    <p>To the extent permitted by applicable law, the app is provided “as is” and “as available,” without promises that it will be error-free, uninterrupted, accurate, or suitable for a particular purpose. To the extent permitted by applicable law, the operator is not responsible for indirect or consequential losses resulting from use of the beta app.</p>
+    <p>These terms do not exclude or limit any responsibility, consumer protection, privacy right, or other legal right that applicable law does not allow to be excluded or limited. Nothing here asks you to waive non-waivable statutory rights.</p>
+
+    <h2>11. Changes and stopping use</h2>
+    <p>The terms may be updated as the beta changes. When a materially updated version is provided in the app, you may be asked to review and accept it before continuing. You can stop using the app whenever you choose. If you stop using it, your local profile remains on your device until you or someone with access to that device removes it.</p>
+
+    <h2>12. Questions and legal contact</h2>
+    <p>Use the support or contact channel published with the YourGym download for questions about these terms or privacy. Before distributing YourGym publicly, the operator must publish a monitored contact address and identify the legal person or entity responsible for the app. Those details have not been supplied for this release and are intentionally not invented here.</p>
+
+    <h2>13. Applicable law</h2>
+    <p>Mandatory laws and rights that apply to you continue to apply. These terms do not select a governing law, court location, arbitration process, or class-action waiver. Obtain jurisdiction-specific advice before adding any such provisions.</p>
+    <div class="notice"><strong>Before public release:</strong> review this document against the actual data flows, add a real support contact and publisher identity, assess privacy obligations in every intended market, and obtain legal review before commercial release. Posting terms alone does not make an app legally compliant.<p>Official starting points (not a complete compliance checklist): <a href="https://www.ftc.gov/business-guidance/resources/complying-coppa-frequently-asked-questions" target="_blank" rel="noopener noreferrer">FTC guidance on children's online privacy (COPPA)</a> and <a href="https://privacy.ca.gov/california-privacy-rights/rights-under-the-california-consumer-privacy-act/" target="_blank" rel="noopener noreferrer">California privacy rights overview</a>.</p></div>
+    <p><a href="privacy.html">Read the Privacy Notice</a> · <a href="setup.html">Return to YourGym setup</a></p>
+  </main>
+  <footer>These terms describe the current desktop build, including its online authentication provider and local-only training data. Material changes to those services should be reflected in updated terms and privacy disclosures.</footer>
+</body>
+</html>

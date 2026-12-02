@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light"><title>YourGym Privacy Notice</title>
+<style>
+:root{color-scheme:light;font-family:Inter,"Segoe UI",Arial,sans-serif;color:#20251f;background:#f3f5f1}
+*{box-sizing:border-box}body{margin:0;line-height:1.65}.top{background:#30442e;color:#f4f6f1;padding:18px max(20px,calc((100% - 900px)/2));display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}.brand{font-size:20px;font-weight:850}.top a{color:#dce9d3;font-weight:700;text-decoration:none}main{max-width:900px;margin:32px auto;padding:clamp(22px,4vw,42px);background:#fff;border:1px solid #e1e6dc;border-radius:18px}h1{font-size:32px;line-height:1.15;margin:0 0 8px;letter-spacing:-1px}h2{font-size:19px;margin:28px 0 8px}p,li{color:#3b4338}.meta{font-size:13px;color:#758071}.notice{margin:20px 0;padding:14px 16px;background:#f1f6eb;border-radius:10px;color:#3f5834}.notice strong{color:#263a23}a{color:#355c2b;font-weight:700}footer{max-width:900px;margin:0 auto 30px;padding:0 20px;color:#6b7467;font-size:12px}@media(max-width:620px){.top{padding:16px 20px}main{margin:14px 10px}}
+</style></head>
+<body>
+<header class="top"><div class="brand">YourGym · Privacy</div><nav><a href="home.html">Back to YourGym</a></nav></header>
+<main>
+<h1>Privacy Notice</h1><p class="meta">Current desktop release · Effective November 20, 2026</p>
+<div class="notice"><strong>At a glance:</strong> YourGym uses Supabase for account sign-in and a shared, read-only equipment catalogue. Ordinary app accounts can read shared equipment descriptions and approved reference-photo links but cannot change shared catalogue records. Personal correction photos are stored separately in a private account folder.</div>
+<h2>1. Information stored on your device</h2>
+<p>YourGym stores profile details, saved workouts, equipment selections, preferences, scan history, and cached image-matching data on your device. These local records remain on the device unless you clear them using an app feature or remove the local profile data. Other people who can access your device account may also be able to access locally stored information.</p>
+<h2>2. Account information</h2>
+<p>Supabase Auth processes the email address and sign-in credentials needed for account access and password recovery. Do not share your password. YourGym does not put Supabase secret or service-role keys in the desktop client.</p>
+<h2>3. Equipment scanning and reference photos</h2>
+<p>Equipment recognition uses SigLIP 2 image matching on the device. A photo selected for a scan is processed locally and is not uploaded just because you scanned it. If you explicitly choose to save a correction photo, YourGym stores it in your private Supabase photo folder. That personal photo is not made part of the shared catalogue.</p>
+<p>The shared equipment catalogue and approved reference-photo metadata are read from Supabase using read-only access. The app downloads image files directly from the image hosts named in shared records. Those hosts may receive ordinary request information such as your IP address, requested file, and connection metadata. Image links are third-party hosted product/reference images. Their reuse rights have not all been independently verified; source attribution alone does not grant permission to redistribute them.</p>
+<h2>4. Shared catalogue permissions</h2>
+<p>All YourGym users can read the shared catalogue and its approved image references so the scanner can work consistently across accounts. Normal app users do not have permission through the app to insert, edit, or delete shared catalogue records. Personal correction photos use a separate private storage area and remain restricted to the account that saved them.</p>
+<h2>5. Network requests and other services</h2>
+<p>Network access may be used for sign-in, downloading the on-device SigLIP 2 model, reading the shared catalogue, and fetching the reference images listed in that catalogue. YourGym does not send a scan image to an image-recognition cloud service as part of the normal scan flow. Third-party services have their own terms and privacy policies, which govern their services.</p>
+<h2>6. Retention and deletion</h2>
+<p>Local profile and workout information remains on your device until you remove it. Deleting the desktop launcher does not necessarily delete local profile files or cached model data. A personal photo saved to the private cloud library remains until removed through the relevant account or storage process.</p>
+<h2>7. Young users</h2>
+<p>This release does not include a verified parental-consent workflow. A parent or guardian should review the app and its privacy practices before a young person creates an online account or saves personal images. Do not upload photographs containing other people or sensitive personal information without permission.</p>
+<h2>8. Security</h2>
+<p>YourGym uses access controls for shared catalogue records and private account photos, but no software can guarantee absolute security. Keep your device and operating system updated, use a strong account password, and do not share your account credentials.</p>
+<h2>9. Changes and contact</h2>
+<p>This notice may be updated as the app changes. The publisher has not yet provided a monitored support email or legal publisher address for this build; those details should be published before broad public distribution.</p>
+<p><a href="terms.html">Read the Terms of Use</a></p>
+</main><footer>Privacy notice for the current YourGym desktop release. This page is informational and is not jurisdiction-specific legal advice.</footer>
+</body></html>

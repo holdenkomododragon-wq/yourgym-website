@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <script src="js/scanner-config.js?v=1.8.25.17" defer></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="theme-color" content="#f4f5f1">
+  <meta name="description" content="Generate exercise ideas using equipment in your YourGym setup.">
+  <title>Workouts · YourGym</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/icons/yourgym-192.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icons/yourgym-192.png">
+  <link rel="stylesheet" href="css/style.css?v=desktop-clean-two-column-20261110-v5">
+  <script src="js/data.js" defer></script>
+  <script src="js/app.js?v=desktop-clean-two-column-20261110-v5" defer></script>
+  <script src="js/model-network.js?v=on-demand-workout-ai-20261110-v2" defer></script>
+  <script src="js/workout-ai.js?v=on-demand-workout-ai-20261110-v2" defer></script>
+  <script src="js/workout-core.js?v=workout-options-and-prescriptions-20261110-v1" defer></script>
+  <script src="js/workouts.js?v=workout-options-and-prescriptions-20261110-v1" defer></script>
+
+<script src="js/draft-store.js?v=1.8.25.17" defer></script><script src="js/soft-nav.js?v=1.8.25.17" defer></script>
+</head>
+<body data-page="workouts">
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="home.html"><span class="brand-mark">Y</span><span>YourGym</span></a>
+      <div class="sidebar-label">YOUR WORKSPACE</div>
+      <nav class="side-nav" data-side-nav aria-label="Workspace navigation"><a href="home.html" aria-label="Home"><span aria-hidden="true">⌂</span>Home</a><a href="scan.html" aria-label="Scan"><span aria-hidden="true">⌖</span>Scan</a><a href="workouts.html" class="active" aria-current="page" aria-label="Workouts"><span aria-hidden="true">↗</span>Workout Generator</a><a href="saved-workouts.html" aria-label="Saved Workouts"><span aria-hidden="true">▣</span>Saved Workouts</a><a href="equipment.html" aria-label="Machine Library"><span aria-hidden="true">▤</span>Machine Library</a><a href="profile.html" aria-label="Profile"><span aria-hidden="true">◉</span>Profile</a></nav>
+      <div class="sidebar-bottom"><a href="settings.html" class="simple-link">⚙ Settings</a><div class="sidebar-user"><a class="user-avatar" href="profile.html" aria-label="Your profile" data-user-initial>A</a><span><strong data-sidebar-name>Member</strong><small>YourGym member</small></span></div></div>
+    </aside>
+    <div class="app-content">
+      <header class="app-topbar"><div class="breadcrumb"><a href="home.html">Home</a> &nbsp;/&nbsp; <strong>Workouts</strong></div><a class="user-avatar" href="profile.html" aria-label="Your profile" data-user-initial>A</a></header>
+      <main class="app-main">
+        <div class="page-heading"><div><span class="eyebrow">BUILT AROUND YOUR SETUP</span><h1>Workout Generator.</h1><p>Build one workout at a time around the equipment you have saved. Scan and Machine Library are separate tabs.</p></div></div>
+
+        <section class="panel workout-generator" aria-labelledby="generator-heading" data-generator-heading>
+          <div class="generator-heading"><div><h2 class="panel-title" id="generator-heading">Exercise generator</h2><p class="panel-subtitle">Choose a body area to generate a routine matched to your saved equipment, with movement demos when available.</p></div><span class="tag" data-owned-count>0 available items</span></div>
+          <div class="generator-controls" data-generator-controls>
+            <div class="field"><label for="workout-area">Body area</label><select id="workout-area" data-workout-area><option value="">Choose a body area</option></select></div>
+            <div class="field"><label for="workout-goal">Workout goal</label><select id="workout-goal" data-workout-goal><option value="general-fitness">General fitness</option><option value="movement-practice">Practice movement</option><option value="strength-technique">Build strength skills</option></select></div>
+            <div class="field"><label for="workout-experience">Experience</label><select id="workout-experience" data-workout-experience><option value="new">New to exercise</option><option value="familiar">Some experience</option></select></div>
+            <div class="field"><label for="workout-duration">Available time</label><select id="workout-duration" data-workout-duration><option value="20">About 20 minutes</option><option value="30" selected>About 30 minutes</option><option value="45">About 45 minutes</option></select></div>
+            <button class="button button-dark" type="button" data-generate-workout>Generate workout</button>
+            <button class="button button-outline" type="button" data-generate-ai-workout>Generate with AI</button>
+          </div>
+          <p class="field-hint ai-workout-note">The standard generator works offline using your saved equipment. Optional on-device AI is separate and downloads its model only after you choose Generate with AI.</p>
+          <p class="form-message workout-status" data-workout-status role="status" aria-live="polite" hidden></p>
+          <div class="generated-workout" data-generated-workout aria-live="polite" hidden></div>
+          <div class="generated-actions" data-generated-actions hidden><button class="button button-outline" type="button" data-scramble-workout>Scramble workout</button><button class="button button-outline" type="button" data-save-workout>Save workout</button><button class="button button-dark" type="button" data-log-workout>Log this workout</button><span class="saved-count-note" data-saved-count>0 saved</span></div>
+        </section>
+      </main>
+    </div>
+    <nav class="mobile-nav" data-mobile-nav aria-label="Primary navigation"><a href="home.html" aria-label="Home"><span aria-hidden="true">⌂</span>Home</a><a href="scan.html" aria-label="Scan"><span aria-hidden="true">⌖</span>Scan</a><a href="workouts.html" class="active" aria-current="page" aria-label="Workouts"><span aria-hidden="true">↗</span>Workouts</a><a href="saved-workouts.html" aria-label="Saved Workouts"><span aria-hidden="true">▣</span>Saved</a><a href="equipment.html" aria-label="Machine Library"><span aria-hidden="true">▤</span>Machines</a><a href="profile.html" aria-label="Profile"><span aria-hidden="true">◉</span>Profile</a></nav>
+  </div>
+
+<style>.yourgym-legal-links{padding:18px 20px;text-align:center;font:12px/1.5 "Segoe UI",Arial,sans-serif;color:#657064}.yourgym-legal-links a{color:#365a2c;font-weight:700;margin:0 8px}</style><nav class="yourgym-legal-links" aria-label="Legal information"><a href="terms.html">Terms of Use</a><a href="privacy.html">Privacy Notice</a></nav>
+</body>
+</html>

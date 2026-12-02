@@ -1,0 +1,78 @@
+{
+  "id": "./login.html",
+  "name": "YourGym — Your gym. Your equipment. Your workout.",
+  "short_name": "YourGym",
+  "description": "Your gym. Your equipment. Your workout.",
+  "start_url": "./login.html?mobile=1",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f5f1",
+  "theme_color": "#f4f5f1",
+  "icons": [
+    {
+      "src": "assets/icons/yourgym-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/yourgym-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/icons/yourgym-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/yourgym-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "orientation": "any",
+  "categories": [
+    "health",
+    "lifestyle",
+    "sports"
+  ],
+  "shortcuts": [
+    {
+      "name": "Scan Equipment",
+      "short_name": "Scan",
+      "url": "./scan.html",
+      "icons": [
+        {
+          "src": "assets/icons/yourgym-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Workout Generator",
+      "short_name": "Workouts",
+      "url": "./workouts.html",
+      "icons": [
+        {
+          "src": "assets/icons/yourgym-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Machine Library",
+      "short_name": "Equipment",
+      "url": "./equipment.html",
+      "icons": [
+        {
+          "src": "assets/icons/yourgym-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "description": "Verified local photo references included in this recovered package. Only these verified local assets are used as bundled scanner references.",
+  "referenceCount": 3,
+  "references": [
+    {
+      "file": "assets/equipment/dumbbells-1.jpg",
+      "bytes": 66481,
+      "sha256": "faa72b6cff5247ea139e4c437bda7dc5f32ccb2947bf512c9a2d2e451352b7b4",
+      "width": 500,
+      "height": 366,
+      "format": "JPEG",
+      "creator": "Singlespeedfahrer",
+      "source": "https://commons.wikimedia.org/wiki/File:Kurzhanteln_2_x_15_kg_2v2.jpg",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "equipmentId": "dumbbells"
+    },
+    {
+      "file": "assets/equipment/dumbbells-2.jpg",
+      "bytes": 43268,
+      "sha256": "3f74bc9553c70e1cad8f24a59b03373262fcfae576a58f16d72ebd029c5b0599",
+      "width": 500,
+      "height": 647,
+      "format": "JPEG",
+      "creator": "Designproduct",
+      "source": "https://commons.wikimedia.org/wiki/File:Aluminium_Dumbbell.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "equipmentId": "dumbbells"
+    },
+    {
+      "file": "assets/equipment/mini-stepper.png",
+      "bytes": 173314,
+      "sha256": "ebac09ed18cff050e65cbeed83223de9b4c160a01d4629bdf42faa448bfbd92e",
+      "width": 500,
+      "height": 500,
+      "format": "PNG",
+      "creator": "Iryna Shlaban",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%A1%D1%82%D0%B5%D0%BF%D0%BF%D0%B5%D1%80.png",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "equipmentId": "mini-stepper"
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <script src="js/scanner-config.js?v=1.8.25.25" defer></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="theme-color" content="#31452e">
+  <title>Scan equipment · YourGym</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/icons/yourgym-192.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icons/yourgym-192.png">
+  <link rel="stylesheet" href="css/style.css?v=1.8.25.30-system-oauth-restore">
+  <script src="js/data.js" defer></script>
+  <script src="js/app.js?v=1.8.25.30-system-oauth-restore" defer></script>
+  <script src="js/supabase-config.js?v=siglip-clip-proxy-clarity-20261121-v2" defer></script>
+  <script src="js/supabase-auth.js?v=siglip-clip-proxy-clarity-20261121-v2" defer></script>
+  <script src="js/sheet-database.js?v=1.8.25.25-reference-recovery" defer></script>
+  <script src="js/supabase-vision-database.js?v=1.8.25.25-reference-recovery" defer></script>
+  <script src="js/scanner-photo-tools.js?v=1.8.25.17" defer></script>
+  <script src="js/scanner-photo-store.js?v=1.8.25.17" defer></script>
+  <script src="js/siglip2-vision.js?v=1.8.25.30-system-oauth-restore" defer></script>
+  <script src="js/gemma-image-search.js?v=1.8.25.30" defer></script>
+  <script src="js/ollama-vision.js?v=1.8.25.30" defer></script>
+  <script src="js/scanner-core.js?v=1.8.25.25" defer></script>
+  <script src="js/scanner-learning.js?v=1.8.25.17" defer></script>
+  <script src="js/scanner-quality.js?v=1.8.25.17" defer></script>
+  <script src="js/gym-equipment.js?v=1.8.25.17" defer></script>
+  <script src="js/scanner.js?v=1.8.25.30-system-oauth-restore" defer></script>
+
+<script src="js/draft-store.js?v=1.8.25.17" defer></script><script src="js/soft-nav.js?v=1.8.25.30-system-oauth-restore" defer></script>
+
+</head>
+<body data-page="scan">
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="home.html"><span class="brand-mark">Y</span><span>YourGym</span></a>
+      <div class="sidebar-label">YOUR WORKSPACE</div>
+      <nav class="side-nav" data-side-nav aria-label="Workspace navigation"><a href="home.html" aria-label="Home"><span aria-hidden="true">⌂</span>Home</a><a href="scan.html" class="active" aria-current="page" aria-label="Scan"><span aria-hidden="true">⌖</span>Scan</a><a href="workouts.html" aria-label="Workouts"><span aria-hidden="true">↗</span>Workout Generator</a><a href="saved-workouts.html" aria-label="Saved Workouts"><span aria-hidden="true">▣</span>Saved Workouts</a><a href="equipment.html" aria-label="Machine Library"><span aria-hidden="true">▤</span>Machine Library</a><a href="profile.html" aria-label="Profile"><span aria-hidden="true">◉</span>Profile</a></nav>
+      <div class="sidebar-bottom">
+        <a href="settings.html" class="simple-link">⚙ Settings</a>
+        <div class="sidebar-user"><a class="user-avatar" href="profile.html" aria-label="Your profile" data-user-initial>A</a><span><strong data-sidebar-name>Member</strong><small>YourGym member</small></span></div>
+      </div>
+    </aside>
+    <div class="app-content">
+      <header class="app-topbar"><div class="breadcrumb"><a href="home.html">Home</a> &nbsp;/&nbsp; <strong>Scan</strong></div><a class="user-avatar" href="profile.html" aria-label="Your profile" data-user-initial>A</a></header>
+      <main class="app-main">
+        <div class="page-heading">
+          <div><span class="eyebrow">MAKE YOUR SPACE YOURS</span><h1>Scan your equipment.</h1><p>Take one photo. YourGym opens it in a full-screen view so you can highlight the equipment you want identified.</p></div>
+          <a class="button button-outline" href="equipment.html">Browse equipment <span aria-hidden="true">↗</span></a>
+        </div>
+        <section class="panel scanner-panel" aria-labelledby="scanner-heading">
+          <div class="scanner-heading"><h2 class="panel-title" id="scanner-heading">Find your equipment</h2><p class="sr-only" data-sheet-status role="status" aria-live="polite">Connecting to your Google Sheet equipment database…</p></div>
+          <div class="scanner-layout">
+            <div class="scanner-controls">
+              <div class="scan-camera-actions">
+                <button class="button button-dark" type="button" data-camera-start>Use camera</button>
+                <button class="button button-outline" type="button" data-camera-stop disabled>Stop camera</button>
+                <button class="button button-outline" type="button" data-camera-capture disabled>Capture photo</button>
+                <input id="scan-photo" type="file" accept="image/*" capture="environment" data-scan-input>
+                <label class="button button-outline scan-upload-button" for="scan-photo">Upload photo</label>
+              </div>
+              <p class="sr-only" data-camera-status role="status" aria-live="polite"></p>
+              <div class="scanner-actions">
+                <button class="button button-dark" type="button" data-scan-button disabled>Identify full photo</button>
+                <button class="button button-outline" type="button" data-reopen-selection hidden>Highlight equipment</button>
+                <button class="button button-outline" type="button" data-clear-photo>Clear photo</button>
+              </div>
+              <p class="form-message scanner-message" data-scan-message role="status" aria-live="polite"></p>
+            </div>
+            <div class="scanner-preview-wrap">
+              <div class="scanner-preview" data-preview-empty>
+                <video data-camera-preview autoplay muted playsinline hidden aria-label="Live camera preview"></video>
+                <img data-image-preview alt="Selected equipment photo" hidden>
+                <div class="scanner-preview-empty"><span class="scan-target" aria-hidden="true">⌖</span><strong>Photo preview</strong></div>
+                <span class="scan-processing" data-processing hidden><i></i><i></i><i></i><span>Thinking</span></span>
+              </div>
+              <div class="scan-photo-thumbnails" data-photo-thumbnails aria-label="Selected photo"></div>
+
+            </div>
+          </div>
+        </section>
+        <section class="scan-index-status" data-scan-index-status hidden aria-live="polite"><div><strong data-index-status-text>Preparing one reference photo for each machine…</strong><small data-index-status-detail>Reference images are cached on this computer for offline scans.</small></div><progress data-index-progress max="100" value="0"></progress></section>
+
+        <section class="panel scan-result-panel" data-scan-result hidden aria-live="polite"></section>
+        <section class="panel scan-unknown-panel" data-unknown-panel hidden>
+          <div><span class="eyebrow">NO CONFIDENT MATCH</span><h2 class="panel-title">No reliable match was found.</h2><p class="panel-subtitle">YourGym will not guess when the photo does not strongly match a stored reference. Choose the equipment manually only if you recognize it. Confirmed items are added to My Equipment.</p></div>
+          <div class="scan-match-candidates" data-scan-suggestions hidden aria-label="Suggested equipment choices"></div>
+          <form data-unknown-form class="unknown-form">
+            <div class="field"><label for="scan-correction-search">Search equipment</label><input id="scan-correction-search" type="search" data-correction-search placeholder="Type a machine name"></div><div class="field"><label for="scan-correction">Equipment</label><select id="scan-correction" data-scan-correction><option value="">I do not know the exact item</option></select></div>
+            <div class="field"><label for="scan-category">Body-area category</label><select id="scan-category" name="category" data-scan-category required><option value="">Choose a body area</option></select></div>
+            <label class="scan-reference-consent"><input type="checkbox" data-save-reference> Also save a copy to your private Supabase reference library. This is optional and is not shared publicly.</label>
+            <button class="button button-dark" type="submit" data-submit-unknown>Save choice</button>
+          </form>
+          <p class="form-message" data-unknown-message role="status" aria-live="polite"></p>
+        </section>
+
+      </main>
+    </div>
+    <nav class="mobile-nav" data-mobile-nav aria-label="Primary navigation"><a href="home.html" aria-label="Home"><span aria-hidden="true">⌂</span>Home</a><a href="scan.html" class="active" aria-current="page" aria-label="Scan"><span aria-hidden="true">⌖</span>Scan</a><a href="workouts.html" aria-label="Workouts"><span aria-hidden="true">↗</span>Workouts</a><a href="saved-workouts.html" aria-label="Saved Workouts"><span aria-hidden="true">▣</span>Saved</a><a href="equipment.html" aria-label="Machine Library"><span aria-hidden="true">▤</span>Machines</a><a href="profile.html" aria-label="Profile"><span aria-hidden="true">◉</span>Profile</a></nav>
+  </div>
+
+  <section class="scan-selection-modal" data-selection-modal hidden role="dialog" aria-modal="true" aria-labelledby="selection-heading" aria-describedby="selection-instructions">
+    <div class="scan-selection-card">
+      <header class="scan-selection-header">
+        <div class="scan-selection-brand"><span class="brand-mark">Y</span><span>YourGym</span><small>PHOTO SELECTION</small></div>
+        <button class="scan-selection-close" type="button" data-selection-cancel aria-label="Return to scanner">Back</button>
+      </header>
+      <div class="scan-selection-instructions">
+        <span class="eyebrow">ONE PHOTO · ONE MACHINE</span>
+        <h1 id="selection-heading">Highlight the equipment you want identified.</h1>
+        <p id="selection-instructions">Draw a closed line around the machine with your mouse or finger. YourGym will crop the highlighted area, compare it with shared equipment photo references, and cross-check the result locally.</p>
+      </div>
+      <div class="scan-selection-stage" data-selection-stage>
+        <img data-selection-image alt="Photo to highlight for equipment identification" draggable="false">
+        <canvas data-selection-canvas tabindex="0" aria-label="Draw a closed outline around the equipment"></canvas>
+        <div class="scan-selection-stage-hint" data-selection-stage-hint>Draw around the equipment in the photo</div>
+      </div>
+      <footer class="scan-selection-footer">
+        <div class="scan-selection-feedback" data-selection-status role="status" aria-live="polite">Trace around the machine. Keep your outline inside the photo.</div>
+        <div class="scan-selection-actions">
+          <button class="button button-outline" type="button" data-selection-clear disabled>Clear outline</button>
+          <button class="button button-outline" type="button" data-selection-whole>Use entire photo</button>
+          <button class="button button-dark" type="button" data-selection-scan disabled>Identify highlighted equipment</button>
+        </div>
+      </footer>
+    </div>
+  </section>
+
+<style>.yourgym-legal-links{padding:18px 20px;text-align:center;font:12px/1.5 "Segoe UI",Arial,sans-serif;color:#657064}.yourgym-legal-links a{color:#365a2c;font-weight:700;margin:0 8px}</style><nav class="yourgym-legal-links" aria-label="Legal information"><a href="terms.html">Terms of Use</a><a href="privacy.html">Privacy Notice</a></nav>
+</body>
+</html>

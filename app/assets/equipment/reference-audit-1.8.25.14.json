@@ -1,0 +1,1061 @@
+{
+  "schemaVersion": 1,
+  "release": "1.8.25.14",
+  "sourceSpreadsheetId": "1blSg9pFE3s36ErC1nyvsikoP2shrX9CKt6_fphBLpoY",
+  "workingCopySpreadsheetId": "11JkdO_qGKaRdeZCvdzejvnnGiw1wOgRIGKFRbO4P2xU",
+  "workingCopyUrl": "https://docs.google.com/spreadsheets/d/11JkdO_qGKaRdeZCvdzejvnnGiw1wOgRIGKFRbO4P2xU/edit",
+  "computedAt": "2026-11-22",
+  "counts": {
+    "equipmentCategories": 88,
+    "possiblePictureSlots": 264,
+    "populatedHttpsPictureUrlSlots": 264,
+    "uniqueExactUrlStrings": 204,
+    "exactDuplicateUrlGroups": 36,
+    "duplicateOccurrencesBeyondFirst": 60
+  },
+  "verification": {
+    "remoteRetrieval": "NOT_VERIFIED",
+    "imageDecoding": "NOT_VERIFIED",
+    "visualCategoryMatch": "NOT_VERIFIED",
+    "imageByteDuplicateDetection": "NOT_RUN",
+    "licenseAndRedistributionRights": "UNVERIFIED"
+  },
+  "parserRule": "Only columns explicitly named Picture 1 URL, Picture 2 URL and Picture 3 URL (or supported explicit legacy Picture URL header) may be scanner photo references. Notes/source links and gallery IMAGE() formulas are never scanned for arbitrary URLs.",
+  "categories": [
+    {
+      "id": "leg-press",
+      "name": "Leg press",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "NO_EXACT_DUPLICATE_FLAG",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": []
+    },
+    {
+      "id": "leg-extension",
+      "name": "Leg extension machine",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "NO_EXACT_DUPLICATE_FLAG",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": []
+    },
+    {
+      "id": "seated-leg-curl",
+      "name": "Seated leg curl",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "REVIEW",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": [
+        "A selectorized leg-curl image appears across seated and prone variants; visually inspect orientation."
+      ]
+    },
+    {
+      "id": "hack-squat",
+      "name": "Hack squat machine",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "REVIEW",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": [
+        "Hack, pendulum and sissy squat must be distinguished; at least one image URL family is reused."
+      ]
+    },
+    {
+      "id": "smith-machine",
+      "name": "Smith machine",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "REVIEW",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": [
+        "A Smith-machine/power-rack image URL is shared; verify guide rails versus free rack uprights."
+      ]
+    },
+    {
+      "id": "chest-press",
+      "name": "Seated chest press",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "REVIEW",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": [
+        "Chest-press and fly/pec-deck categories share images; verify arms, pads and press handles.",
+        "A decline-press image is used in the seated chest-press category; verify bench angle."
+      ]
+    },
+    {
+      "id": "pec-deck",
+      "name": "Pec deck machine",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "REVIEW",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": [
+        "Chest-press and fly/pec-deck categories share images; verify arms, pads and press handles.",
+        "Pec-deck and rear-delt/pec-fly images are shared; verify facing direction and machine geometry."
+      ]
+    },
+    {
+      "id": "incline-chest-press",
+      "name": "Incline chest press machine",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "NO_EXACT_DUPLICATE_FLAG",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": []
+    },
+    {
+      "id": "lat-pulldown",
+      "name": "Lat pulldown station",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "NO_EXACT_DUPLICATE_FLAG",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": []
+    },
+    {
+      "id": "seated-cable-row",
+      "name": "Seated cable row station",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "REVIEW",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": [
+        "Several row machines share exact photos; identify pulley height, chest support, lever and grip arrangement.",
+        "A lat-pull product image is reused in row categories; verify whether it is a row or pulldown."
+      ]
+    },
+    {
+      "id": "assisted-pullup",
+      "name": "Assisted pull-up machine",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "REVIEW",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": [
+        "A vertical station image is shared; distinguish counterweighted stack/foot platform from captain-chair pads."
+      ]
+    },
+    {
+      "id": "chest-supported-row",
+      "name": "Chest-supported row machine",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "REVIEW",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": [
+        "A similar row image is shared; check chest pad and handle path."
+      ]
+    },
+    {
+      "id": "shoulder-press",
+      "name": "Shoulder press machine",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "REVIEW",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": [
+        "Shoulder-press and lateral-raise imagery overlaps; verify pressing handles versus elbow/arm pads."
+      ]
+    },
+    {
+      "id": "reverse-pec-deck",
+      "name": "Reverse pec deck",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "REVIEW",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": [
+        "Pec-deck and rear-delt/pec-fly images are shared; verify facing direction and machine geometry."
+      ]
+    },
+    {
+      "id": "cable-crossover",
+      "name": "Cable crossover station",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "REVIEW",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": [
+        "Cable tower imagery appears in both; the same tower can support both exercises, but this is a station/equipment taxonomy decision.",
+        "Adjustable cable pulley images are reused across station and exercise-station categories; avoid duplicate class-only labels if these are the same station."
+      ]
+    },
+    {
+      "id": "preacher-curl",
+      "name": "Preacher curl bench",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "REVIEW",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": [
+        "A weight-bench photo is shared with preacher/ab bench categories; verify preacher pad and decline geometry.",
+        "Biceps curl machine imagery crosses free-standing and preacher variants; check pad, lever and plate-loaded design."
+      ]
+    },
+    {
+      "id": "bicep-curl-machine",
+      "name": "Biceps curl machine",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "REVIEW",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": [
+        "Biceps curl machine imagery crosses free-standing and preacher variants; check pad, lever and plate-loaded design.",
+        "Precor biceps curl product imagery appears in both classes; distinguish general seated curl from preacher-style support."
+      ]
+    },
+    {
+      "id": "triceps-pushdown",
+      "name": "Cable pushdown station",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "REVIEW",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": [
+        "Cable tower imagery appears in both; the same tower can support both exercises, but this is a station/equipment taxonomy decision.",
+        "Adjustable cable pulley images are reused across station and exercise-station categories; avoid duplicate class-only labels if these are the same station."
+      ]
+    },
+    {
+      "id": "triceps-extension-machine",
+      "name": "Triceps extension machine",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "REVIEW",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": [
+        "Triceps extension imagery is reused; verify movement path and body position.",
+        "Cybex triceps-extension reference also appears in seated dip; visually verify distinct machine type."
+      ]
+    },
+    {
+      "id": "ab-crunch",
+      "name": "Abdominal crunch machine",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "REVIEW",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": [
+        "A torso machine product image appears in abdominal crunch and rotary torso; inspect trunk-motion mechanism."
+      ]
+    },
+    {
+      "id": "cable-woodchop",
+      "name": "Cable woodchop station",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "REVIEW",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": [
+        "Adjustable cable pulley images are reused across station and exercise-station categories; avoid duplicate class-only labels if these are the same station.",
+        "Same adjustable-pulley image appears; this likely represents an exercise on a shared station rather than a unique woodchop machine."
+      ]
+    },
+    {
+      "id": "hip-thrust-machine",
+      "name": "Hip thrust machine",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "REVIEW",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": [
+        "Glute/hip thrust references are shared across kickback and glute-drive categories; verify pads, belt and lever structures.",
+        "A general multi-hip product image is shared; inspect the actual movement arm."
+      ]
+    },
+    {
+      "id": "glute-kickback",
+      "name": "Glute kickback machine",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "REVIEW",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": [
+        "Glute/hip thrust references are shared across kickback and glute-drive categories; verify pads, belt and lever structures.",
+        "A general multi-hip product image is shared; inspect the actual movement arm."
+      ]
+    },
+    {
+      "id": "standing-calf-raise",
+      "name": "Standing calf raise machine",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "REVIEW",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": [
+        "Calf-raise imagery overlaps; verify standing shoulder-pad arrangement versus seated knee pad.",
+        "Donkey raise imagery appears in standing calf category; verify supported forward-lean position."
+      ]
+    },
+    {
+      "id": "dumbbells",
+      "name": "Dumbbells",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "NO_EXACT_DUPLICATE_FLAG",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": []
+    },
+    {
+      "id": "adjustable-bench",
+      "name": "Adjustable weight bench",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "REVIEW",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": [
+        "A weight-bench photo is shared with preacher/ab bench categories; verify preacher pad and decline geometry.",
+        "Generic bench image reused; confirm separate decline-ab support and adjustment."
+      ]
+    },
+    {
+      "id": "olympic-barbell",
+      "name": "Olympic barbell",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "NO_EXACT_DUPLICATE_FLAG",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": []
+    },
+    {
+      "id": "power-rack",
+      "name": "Power rack",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "REVIEW",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": [
+        "A Smith-machine/power-rack image URL is shared; verify guide rails versus free rack uprights."
+      ]
+    },
+    {
+      "id": "ez-curl-bar",
+      "name": "EZ curl bar",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "NO_EXACT_DUPLICATE_FLAG",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": []
+    },
+    {
+      "id": "kettlebell",
+      "name": "Kettlebell",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "NO_EXACT_DUPLICATE_FLAG",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": []
+    },
+    {
+      "id": "weight-plates",
+      "name": "Weight plates",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "NO_EXACT_DUPLICATE_FLAG",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": []
+    },
+    {
+      "id": "rowing-ergometer",
+      "name": "Indoor rowing machine",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "REVIEW",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": [
+        "The same rower-like image is reused; a SkiErg is normally a tall vertical pull station, not a rowing ergometer."
+      ]
+    },
+    {
+      "id": "stationary-bike",
+      "name": "Stationary bike",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "REVIEW",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": [
+        "Gym bike image shared; check upright exercise-bike versus cycling/spin frame.",
+        "High-risk cardio duplicate: same recumbent-bike-looking photo is reused across six very different cardio categories."
+      ]
+    },
+    {
+      "id": "mini-stepper",
+      "name": "Compact stepper",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "REVIEW",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": [
+        "Stepper imagery shared across compact stepper, StepMill and vertical climber; verify scale and moving mechanisms."
+      ]
+    },
+    {
+      "id": "horizontal-leg-press",
+      "name": "Horizontal leg press",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "REVIEW",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": [
+        "Leg-press image reused; verify horizontal sled versus vertical carriage orientation."
+      ]
+    },
+    {
+      "id": "vertical-leg-press",
+      "name": "Vertical leg press",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "REVIEW",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": [
+        "Leg-press image reused; verify horizontal sled versus vertical carriage orientation."
+      ]
+    },
+    {
+      "id": "plate-loaded-leg-press",
+      "name": "Plate-loaded leg press",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "NO_EXACT_DUPLICATE_FLAG",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": []
+    },
+    {
+      "id": "single-leg-press-machine",
+      "name": "Single-leg press machine",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "NO_EXACT_DUPLICATE_FLAG",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": []
+    },
+    {
+      "id": "pendulum-squat",
+      "name": "Pendulum squat machine",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "REVIEW",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": [
+        "Hack, pendulum and sissy squat must be distinguished; at least one image URL family is reused."
+      ]
+    },
+    {
+      "id": "v-squat",
+      "name": "V-squat / leverage squat machine",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "NO_EXACT_DUPLICATE_FLAG",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": []
+    },
+    {
+      "id": "belt-squat",
+      "name": "Belt squat machine",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "NO_EXACT_DUPLICATE_FLAG",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": []
+    },
+    {
+      "id": "prone-leg-curl",
+      "name": "Prone / lying leg curl",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "REVIEW",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": [
+        "A selectorized leg-curl image appears across seated and prone variants; visually inspect orientation."
+      ]
+    },
+    {
+      "id": "standing-leg-curl",
+      "name": "Standing single-leg curl machine",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "NO_EXACT_DUPLICATE_FLAG",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": []
+    },
+    {
+      "id": "hip-abductor-machine",
+      "name": "Hip abduction machine",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "REVIEW",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": [
+        "A dual abductor/adductor product may legitimately serve both functions; document dual-function instead of treating this as two distinct visual classes."
+      ]
+    },
+    {
+      "id": "hip-adductor-machine",
+      "name": "Hip adduction machine",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "REVIEW",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": [
+        "A dual abductor/adductor product may legitimately serve both functions; document dual-function instead of treating this as two distinct visual classes."
+      ]
+    },
+    {
+      "id": "seated-calf-raise-machine",
+      "name": "Seated calf raise machine",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "REVIEW",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": [
+        "Calf-raise imagery overlaps; verify standing shoulder-pad arrangement versus seated knee pad."
+      ]
+    },
+    {
+      "id": "donkey-calf-raise-machine",
+      "name": "Donkey calf raise machine",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "REVIEW",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": [
+        "Donkey raise imagery appears in standing calf category; verify supported forward-lean position."
+      ]
+    },
+    {
+      "id": "tibialis-raise-machine",
+      "name": "Tibialis raise machine",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "NO_EXACT_DUPLICATE_FLAG",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": []
+    },
+    {
+      "id": "glute-ham-developer",
+      "name": "Glute-ham developer (GHD)",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "REVIEW",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": [
+        "Back-extension and GHD references overlap; verify knee/hip pad geometry and range of movement."
+      ]
+    },
+    {
+      "id": "reverse-hyper-machine",
+      "name": "Reverse hyperextension machine",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "REVIEW",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": [
+        "Reverse-hyper and back-extension share a product image; distinguish pendulum leg cradle versus torso-extension support."
+      ]
+    },
+    {
+      "id": "back-extension-machine",
+      "name": "Back extension machine",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "REVIEW",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": [
+        "Back-extension and GHD references overlap; verify knee/hip pad geometry and range of movement.",
+        "Reverse-hyper and back-extension share a product image; distinguish pendulum leg cradle versus torso-extension support."
+      ]
+    },
+    {
+      "id": "multi-hip-machine",
+      "name": "Multi-hip / 4-way machine",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "REVIEW",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": [
+        "A general multi-hip product image is shared; inspect the actual movement arm."
+      ]
+    },
+    {
+      "id": "decline-chest-press",
+      "name": "Decline chest press machine",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "REVIEW",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": [
+        "A decline-press image is used in the seated chest-press category; verify bench angle."
+      ]
+    },
+    {
+      "id": "plate-loaded-chest-press",
+      "name": "Plate-loaded chest press",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "REVIEW",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": [
+        "Chest-press and fly/pec-deck categories share images; verify arms, pads and press handles.",
+        "Plate-loaded press image shared; verify flat versus inclined pressing angle."
+      ]
+    },
+    {
+      "id": "incline-plate-loaded-press",
+      "name": "Incline plate-loaded chest press",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "REVIEW",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": [
+        "Plate-loaded press image shared; verify flat versus inclined pressing angle."
+      ]
+    },
+    {
+      "id": "chest-fly-machine",
+      "name": "Chest fly / butterfly machine",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "REVIEW",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": [
+        "Chest-press and fly/pec-deck categories share images; verify arms, pads and press handles.",
+        "Pec-deck and rear-delt/pec-fly images are shared; verify facing direction and machine geometry."
+      ]
+    },
+    {
+      "id": "iso-lateral-row-machine",
+      "name": "Iso-lateral row machine",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "REVIEW",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": [
+        "Several row machines share exact photos; identify pulley height, chest support, lever and grip arrangement.",
+        "A lat-pull product image is reused in row categories; verify whether it is a row or pulldown."
+      ]
+    },
+    {
+      "id": "high-row-machine",
+      "name": "High row machine",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "REVIEW",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": [
+        "Several row machines share exact photos; identify pulley height, chest support, lever and grip arrangement.",
+        "A similar row image is shared; check chest pad and handle path."
+      ]
+    },
+    {
+      "id": "pullover-machine",
+      "name": "Pullover machine",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "NO_EXACT_DUPLICATE_FLAG",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": []
+    },
+    {
+      "id": "lateral-raise-machine",
+      "name": "Lateral raise machine",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "REVIEW",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": [
+        "Shoulder-press and lateral-raise imagery overlaps; verify pressing handles versus elbow/arm pads."
+      ]
+    },
+    {
+      "id": "plate-loaded-shoulder-press",
+      "name": "Plate-loaded shoulder press",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "REVIEW",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": [
+        "Shoulder-press and lateral-raise imagery overlaps; verify pressing handles versus elbow/arm pads."
+      ]
+    },
+    {
+      "id": "shrug-machine",
+      "name": "Shoulder shrug machine",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "NO_EXACT_DUPLICATE_FLAG",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": []
+    },
+    {
+      "id": "preacher-curl-machine",
+      "name": "Preacher curl machine",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "REVIEW",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": [
+        "Biceps curl machine imagery crosses free-standing and preacher variants; check pad, lever and plate-loaded design.",
+        "Precor biceps curl product imagery appears in both classes; distinguish general seated curl from preacher-style support."
+      ]
+    },
+    {
+      "id": "plate-loaded-biceps-curl",
+      "name": "Plate-loaded biceps curl machine",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "REVIEW",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": [
+        "Biceps curl machine imagery crosses free-standing and preacher variants; check pad, lever and plate-loaded design."
+      ]
+    },
+    {
+      "id": "dip-machine",
+      "name": "Seated dip machine",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "REVIEW",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": [
+        "Triceps extension imagery is reused; verify movement path and body position.",
+        "Cybex triceps-extension reference also appears in seated dip; visually verify distinct machine type."
+      ]
+    },
+    {
+      "id": "overhead-triceps-machine",
+      "name": "Overhead triceps extension machine",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "REVIEW",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": [
+        "Triceps extension imagery is reused; verify movement path and body position."
+      ]
+    },
+    {
+      "id": "rotary-torso-machine",
+      "name": "Rotary torso machine",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "REVIEW",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": [
+        "A torso machine product image appears in abdominal crunch and rotary torso; inspect trunk-motion mechanism."
+      ]
+    },
+    {
+      "id": "captains-chair",
+      "name": "Captain\\",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "REVIEW",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": [
+        "A vertical station image is shared; distinguish counterweighted stack/foot platform from captain-chair pads."
+      ]
+    },
+    {
+      "id": "decline-ab-bench",
+      "name": "Decline ab bench",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "REVIEW",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": [
+        "A weight-bench photo is shared with preacher/ab bench categories; verify preacher pad and decline geometry.",
+        "Generic bench image reused; confirm separate decline-ab support and adjustment."
+      ]
+    },
+    {
+      "id": "ab-wheel",
+      "name": "Ab wheel roller",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "NO_EXACT_DUPLICATE_FLAG",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": []
+    },
+    {
+      "id": "glute-drive-machine",
+      "name": "Glute drive / hip thrust machine",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "REVIEW",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": [
+        "Glute/hip thrust references are shared across kickback and glute-drive categories; verify pads, belt and lever structures."
+      ]
+    },
+    {
+      "id": "cable-station",
+      "name": "Adjustable cable station",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "REVIEW",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": [
+        "Adjustable cable pulley images are reused across station and exercise-station categories; avoid duplicate class-only labels if these are the same station.",
+        "Same adjustable-pulley image appears; this likely represents an exercise on a shared station rather than a unique woodchop machine."
+      ]
+    },
+    {
+      "id": "battle-ropes",
+      "name": "Battle ropes",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "NO_EXACT_DUPLICATE_FLAG",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": []
+    },
+    {
+      "id": "training-sled",
+      "name": "Push/pull training sled",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "NO_EXACT_DUPLICATE_FLAG",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": []
+    },
+    {
+      "id": "resistance-bands",
+      "name": "Resistance bands",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "NO_EXACT_DUPLICATE_FLAG",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": []
+    },
+    {
+      "id": "treadmill",
+      "name": "Treadmill",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "NO_EXACT_DUPLICATE_FLAG",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": []
+    },
+    {
+      "id": "elliptical-trainer",
+      "name": "Elliptical trainer / cross trainer",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "NO_EXACT_DUPLICATE_FLAG",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": []
+    },
+    {
+      "id": "stair-climber-machine",
+      "name": "Commercial stair climber / StepMill",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "REVIEW",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": [
+        "Stepper imagery shared across compact stepper, StepMill and vertical climber; verify scale and moving mechanisms."
+      ]
+    },
+    {
+      "id": "recumbent-bike",
+      "name": "Recumbent stationary bike",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "REVIEW",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": [
+        "High-risk cardio duplicate: same recumbent-bike-looking photo is reused across six very different cardio categories."
+      ]
+    },
+    {
+      "id": "spin-bike",
+      "name": "Indoor cycling / spin bike",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "REVIEW",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": [
+        "Gym bike image shared; check upright exercise-bike versus cycling/spin frame.",
+        "High-risk cardio duplicate: same recumbent-bike-looking photo is reused across six very different cardio categories."
+      ]
+    },
+    {
+      "id": "air-bike",
+      "name": "Air bike / fan bike",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "REVIEW",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": [
+        "High-risk cardio duplicate: same recumbent-bike-looking photo is reused across six very different cardio categories."
+      ]
+    },
+    {
+      "id": "ski-ergometer",
+      "name": "Ski ergometer",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "REVIEW",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": [
+        "The same rower-like image is reused; a SkiErg is normally a tall vertical pull station, not a rowing ergometer.",
+        "High-risk cardio duplicate: same recumbent-bike-looking photo is reused across six very different cardio categories."
+      ]
+    },
+    {
+      "id": "vertical-climber",
+      "name": "Vertical climber",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "REVIEW",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": [
+        "High-risk cardio duplicate: same recumbent-bike-looking photo is reused across six very different cardio categories.",
+        "Stepper imagery shared across compact stepper, StepMill and vertical climber; verify scale and moving mechanisms."
+      ]
+    },
+    {
+      "id": "t-bar-row-machine",
+      "name": "T-bar row machine",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "REVIEW",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": [
+        "Several row machines share exact photos; identify pulley height, chest support, lever and grip arrangement.",
+        "A lat-pull product image is reused in row categories; verify whether it is a row or pulldown."
+      ]
+    },
+    {
+      "id": "sissy-squat-machine",
+      "name": "Sissy squat machine",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "REVIEW",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": [
+        "Hack, pendulum and sissy squat must be distinguished; at least one image URL family is reused."
+      ]
+    },
+    {
+      "id": "incline-treadmill",
+      "name": "Incline treadmill",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "NO_EXACT_DUPLICATE_FLAG",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": []
+    },
+    {
+      "id": "plate-loaded-t-bar-row",
+      "name": "Plate-loaded T-bar row",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "REVIEW",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": [
+        "Several row machines share exact photos; identify pulley height, chest support, lever and grip arrangement.",
+        "A lat-pull product image is reused in row categories; verify whether it is a row or pulldown."
+      ]
+    },
+    {
+      "id": "bench-press-station",
+      "name": "Bench press station",
+      "sourcePictureSlots": 3,
+      "populatedHttpsPictureSlots": 3,
+      "exactDuplicateReview": "NO_EXACT_DUPLICATE_FLAG",
+      "visualReview": "UNVERIFIED",
+      "rightsReview": "UNVERIFIED",
+      "reviewNotes": []
+    }
+  ],
+  "notes": "This audit does not replace any original photograph. Every URL is populated but not every URL is a reachable/correct/licensed image. See the linked working spreadsheet copy for exact per-row URLs and repeated URL details."
+}

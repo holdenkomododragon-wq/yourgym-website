@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <script src="js/scanner-config.js?v=1.8.25.17" defer></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="mobile-web-app-capable" content="yes">
+  <title>Machine Library · YourGym</title>
+  <meta name="theme-color" content="#f4f5f1">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/icons/yourgym-192.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icons/yourgym-192.png">
+  <link rel="stylesheet" href="css/style.css?v=siglip-clip-proxy-clarity-20261121-v2">
+  <script src="js/data.js" defer></script>
+  <script src="js/app.js?v=desktop-clean-two-column-20261104-v5" defer></script>
+  <script src="js/supabase-config.js?v=siglip-clip-proxy-clarity-20261121-v2" defer></script>
+  <script src="js/supabase-auth.js?v=siglip-clip-proxy-clarity-20261121-v2" defer></script>
+  <script src="js/sheet-database.js?v=1.8.25.25-reference-recovery" defer></script>
+  <script src="js/supabase-vision-database.js?v=1.8.25.25-reference-recovery" defer></script>
+  <script src="js/scanner-core.js?v=1.8.25.17" defer></script>
+  <script src="js/equipment.js?v=siglip-clip-proxy-clarity-20261121-v2" defer></script>
+
+<script src="js/draft-store.js?v=1.8.25.17" defer></script><script src="js/soft-nav.js?v=1.8.25.17" defer></script>
+</head>
+<body data-page="equipment">
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="home.html"><span class="brand-mark">Y</span><span>YourGym</span></a>
+      <div class="sidebar-label">YOUR WORKSPACE</div><nav class="side-nav" data-side-nav aria-label="Workspace navigation"><a href="home.html" aria-label="Home"><span aria-hidden="true">⌂</span>Home</a><a href="scan.html" aria-label="Scan"><span aria-hidden="true">⌖</span>Scan</a><a href="workouts.html" aria-label="Workout Generator"><span aria-hidden="true">↗</span>Workout Generator</a><a href="saved-workouts.html" aria-label="Saved Workouts"><span aria-hidden="true">▣</span>Saved Workouts</a><a href="equipment.html" class="active" aria-current="page" aria-label="Machine Library"><span aria-hidden="true">▤</span>Machine Library</a><a href="profile.html" aria-label="Profile"><span aria-hidden="true">◉</span>Profile</a></nav>
+      <div class="sidebar-bottom"><a href="settings.html" class="simple-link">⚙ Settings</a><div class="sidebar-user"><a class="user-avatar" href="profile.html" aria-label="Your profile" data-user-initial>A</a><span><strong data-sidebar-name>Member</strong><small>YourGym member</small></span></div></div>
+    </aside>
+    <div class="app-content">
+      <header class="app-topbar"><div class="breadcrumb"><a href="home.html">Home</a> &nbsp;/&nbsp; <strong>Machine Library</strong></div><a class="user-avatar" href="profile.html" aria-label="Your profile" data-user-initial>A</a></header>
+      <main class="app-main">
+        <div class="page-heading"><div><span class="eyebrow">YOUR PERSONAL TOOLKIT</span><h1>Machine Library.</h1><p>Browse the full machine and equipment list. Each item has its own name, type, and target body area.</p></div></div>
+        <div class="equipment-filters" aria-label="Equipment filters">
+          <input type="search" placeholder="Search equipment…" aria-label="Search by equipment name" data-equipment-search>
+          <select aria-label="Filter by body area" data-body-filter><option value="">All body areas</option></select>
+          <select aria-label="Filter by equipment type" data-type-filter><option value="">All equipment types</option></select>
+          <button class="button button-outline" type="button" data-clear-equipment-filters>Clear filters</button>
+        </div>
+        <details class="panel equipment-photo-health" data-photo-health>
+          <summary>Photo health</summary>
+          <div class="equipment-photo-health-results" data-photo-health-results aria-live="polite"><p class="field-hint">Checking the photos already loaded by YourGym…</p></div>
+        </details>
+        <p class="equipment-result-count"><span data-equipment-count>0</span> equipment items</p>
+        <div class="equipment-grid" data-equipment-list aria-live="polite"></div>
+        <nav class="catalog-pagination" data-equipment-pagination aria-label="Machine library pages" hidden><button class="button button-outline" type="button" data-equipment-prev>Previous</button><span data-equipment-page-label aria-live="polite">Page 1 of 1</span><button class="button button-outline" type="button" data-equipment-next>Next</button></nav>
+      </main>
+    </div>
+    <nav class="mobile-nav" data-mobile-nav aria-label="Primary navigation"><a href="home.html" aria-label="Home"><span aria-hidden="true">⌂</span>Home</a><a href="scan.html" aria-label="Scan"><span aria-hidden="true">⌖</span>Scan</a><a href="workouts.html" aria-label="Workout Generator"><span aria-hidden="true">↗</span>Generator</a><a href="saved-workouts.html" aria-label="Saved Workouts"><span aria-hidden="true">▣</span>Saved</a><a href="equipment.html" class="active" aria-current="page" aria-label="Machine Library"><span aria-hidden="true">▤</span>Machines</a><a href="profile.html" aria-label="Profile"><span aria-hidden="true">◉</span>Profile</a></nav>
+  </div>
+
+<style>.yourgym-legal-links{padding:18px 20px;text-align:center;font:12px/1.5 "Segoe UI",Arial,sans-serif;color:#657064}.yourgym-legal-links a{color:#365a2c;font-weight:700;margin:0 8px}</style><nav class="yourgym-legal-links" aria-label="Legal information"><a href="terms.html">Terms of Use</a><a href="privacy.html">Privacy Notice</a></nav>
+</body>
+</html>

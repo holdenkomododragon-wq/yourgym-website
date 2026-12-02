@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <script src="js/scanner-config.js?v=1.8.25.17" defer></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="theme-color" content="#f4f5f1">
+  <meta name="description" content="Your saved YourGym workout plans, stored on this device.">
+  <title>Saved Workouts · YourGym</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/icons/yourgym-192.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icons/yourgym-192.png">
+  <link rel="stylesheet" href="css/style.css?v=desktop-clean-two-column-20261104-v4">
+  <script src="js/data.js" defer></script>
+  <script src="js/app.js?v=desktop-clean-two-column-20261104-v4" defer></script>
+  <script src="js/workout-core.js?v=workout-saves-unlimited-20261026-v3" defer></script>
+  <script src="js/saved-workouts.js?v=workout-saves-unlimited-20261026-v3" defer></script>
+
+<script src="js/draft-store.js?v=1.8.25.17" defer></script><script src="js/soft-nav.js?v=1.8.25.17" defer></script>
+</head>
+<body data-page="saved-workouts">
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="home.html"><span class="brand-mark">Y</span><span>YourGym</span></a>
+      <div class="sidebar-label">YOUR WORKSPACE</div>
+      <nav class="side-nav" data-side-nav aria-label="Workspace navigation">
+        <a href="home.html" aria-label="Home"><span aria-hidden="true">⌂</span>Home</a>
+        <a href="scan.html" aria-label="Scan"><span aria-hidden="true">⌖</span>Scan</a>
+        <a href="workouts.html" aria-label="Workout Generator"><span aria-hidden="true">↗</span>Workout Generator</a>
+        <a href="saved-workouts.html" class="active" aria-current="page" aria-label="Saved Workouts"><span aria-hidden="true">▣</span>Saved Workouts</a>
+        <a href="equipment.html" aria-label="Machine Library"><span aria-hidden="true">▤</span>Machine Library</a>
+        
+        <a href="profile.html" aria-label="Profile"><span aria-hidden="true">◉</span>Profile</a>
+      </nav>
+      <div class="sidebar-bottom"><a href="settings.html" class="simple-link">⚙ Settings</a><div class="sidebar-user"><a class="user-avatar" href="profile.html" aria-label="Your profile" data-user-initial>A</a><span><strong data-sidebar-name>Member</strong><small>Member</small></span></div></div>
+    </aside>
+    <div class="app-content">
+      <header class="app-topbar"><div class="breadcrumb"><a href="home.html">Home</a> &nbsp;/&nbsp; <strong>Saved Workouts</strong></div><a class="user-avatar" href="profile.html" aria-label="Your profile" data-user-initial>A</a></header>
+      <main class="app-main">
+        <div class="page-heading">
+          <div><span class="eyebrow">YOUR PERSONAL LIBRARY</span><h1>Saved Workouts.</h1><p>Save as many workout plans as your device storage allows, then return to a routine or open it in the generator to create a fresh variation.</p></div>
+          <div class="page-heading-actions"><a class="button button-dark" href="workouts.html">Open Workout Generator ↗</a></div>
+        </div>
+        <section class="panel saved-workouts-panel" aria-labelledby="saved-workouts-heading">
+          <div class="saved-workouts-heading"><div><h2 class="panel-title" id="saved-workouts-heading">Your saved plans</h2><p class="panel-subtitle">Saved locally on this device. Remove a plan whenever you no longer need it.</p></div><span class="tag" data-saved-workouts-count>0 saved</span></div>
+          <p class="form-message" data-saved-workouts-status role="status" aria-live="polite" hidden></p>
+          <div class="saved-workouts-list" data-saved-workouts-list aria-live="polite"><div class="empty-state">Loading saved workouts…</div></div>
+          <nav class="catalog-pagination" data-saved-pagination aria-label="Saved workout pages" hidden><button class="button button-outline" type="button" data-saved-prev>Previous</button><span data-saved-page-label aria-live="polite">Page 1 of 1</span><button class="button button-outline" type="button" data-saved-next>Next</button></nav>
+        </section>
+      </main>
+    </div>
+    <nav class="mobile-nav" data-mobile-nav aria-label="Primary navigation">
+      <a href="home.html" aria-label="Home"><span aria-hidden="true">⌂</span>Home</a>
+      <a href="scan.html" aria-label="Scan"><span aria-hidden="true">⌖</span>Scan</a>
+      <a href="workouts.html" aria-label="Workout Generator"><span aria-hidden="true">↗</span>Generator</a>
+      <a href="saved-workouts.html" class="active" aria-current="page" aria-label="Saved Workouts"><span aria-hidden="true">▣</span>Saved</a>
+      <a href="equipment.html" aria-label="Machine Library"><span aria-hidden="true">▤</span>Machines</a>
+      
+      <a href="profile.html" aria-label="Profile"><span aria-hidden="true">◉</span>Profile</a>
+    </nav>
+  </div>
+
+<style>.yourgym-legal-links{padding:18px 20px;text-align:center;font:12px/1.5 "Segoe UI",Arial,sans-serif;color:#657064}.yourgym-legal-links a{color:#365a2c;font-weight:700;margin:0 8px}</style><nav class="yourgym-legal-links" aria-label="Legal information"><a href="terms.html">Terms of Use</a><a href="privacy.html">Privacy Notice</a></nav>
+</body>
+</html>
